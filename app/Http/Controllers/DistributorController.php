@@ -50,6 +50,8 @@ class DistributorController extends Controller
      */
     public function update(UpdateDistributorRequest $request, Distributor $distributor)
     {
-        //
+        $distributor->update($request->validated());
+
+        return redirect()->route('distributors.index');
     }
 }

@@ -5,7 +5,7 @@
 @section('content')
 <form action="{{ route('distributors.update', $distributor) }}" method="post">
   @csrf
-  @method('PATCH')
+  @method('PUT')
 
   <table>
     <tbody>
@@ -25,6 +25,6 @@
     </tbody>
   </table>
 
-  <button type="submit" class="mt-4 px-4 bg-neutral-200 hover:bg-neutral-300 border">Add</button>
+  <button type="submit" class="mt-4 px-4 bg-neutral-200 hover:bg-neutral-300 border">Update</button>
 </form>
 @endsection
