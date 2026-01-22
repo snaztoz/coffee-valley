@@ -13,7 +13,9 @@ class DistributorController extends Controller
      */
     public function index()
     {
-        return view('distributors.index');
+        $distributors = Distributor::all();
+
+        return view('distributors.index', compact('distributors'));
     }
 
     /**
@@ -29,7 +31,9 @@ class DistributorController extends Controller
      */
     public function store(StoreDistributorRequest $request)
     {
-        //
+        Distributor::create($request->validated());
+
+        return redirect()->route('distributors.index');
     }
 
     /**
@@ -37,7 +41,7 @@ class DistributorController extends Controller
      */
     public function edit(Distributor $distributor)
     {
-        return view('distributors.edit');
+        return view('distributors.edit', compact('distributor'));
 
     }
 

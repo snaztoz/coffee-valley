@@ -18,7 +18,7 @@
   @endif
 </head>
 <body>
-  <main class="w-1/2 my-16 mx-auto">
+  <main class="w-2/3 lg:w-1/2 my-16 mx-auto">
     <header>
       <div>
         <h1>Coffee Valley</h1>

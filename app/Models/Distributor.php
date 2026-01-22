@@ -6,5 +6,12 @@ use Illuminate\Database\Eloquent\Model;
 
 class Distributor extends Model
 {
-    //
+    protected $fillable = [
+        'name',
+        'city',
+        'state',
+        'country',
+        'phone',
+        'email',
+    ];
 }
