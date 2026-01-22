@@ -4,10 +4,13 @@ use App\Http\Controllers\BeanController;
 use App\Http\Controllers\DistributorController;
 use App\Http\Controllers\LoginController;
 use App\Http\Controllers\UploadController;
+use App\Models\Bean;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
-    return view('home');
+    $bean = Bean::where('price', '>', 0)->first();
+
+    return view('home', compact('bean'));
 });
 
 Route::get('/login', [LoginController::class, 'login']);
