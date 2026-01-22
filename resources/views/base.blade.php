@@ -28,7 +28,7 @@
         <x-nav-item href="/catalogue" text="Catalogue" />
         <x-nav-item href="/order-statuses" text="Order Status" />
         <x-nav-item href="/distributors" text="Distributors" />
-        <x-nav-item href="/uploads" text="Upload" />
+        <x-nav-item href="/uploads/create" text="Upload" />
         <x-nav-item href="/logout" text="Logout" />
       </nav>
     </header>

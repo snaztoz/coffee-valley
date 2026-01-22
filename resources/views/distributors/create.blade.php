@@ -4,16 +4,15 @@
 
 @section('content')
 
-{{-- @if ($errors->any()) --}}
+@if ($errors->any())
   <div class="py-2 px-4 bg-red-100 border border-red-200">
-    <p>Foo</p>
     <ul>
       @foreach ($errors->all() as $error)
         <li>{{ $error }}</li>
       @endforeach
     </ul>
   </div>
-{{-- @endif --}}
+@endif
 
 <form action="{{ route('distributors.store') }}" method="post" class="mt-4">
   @csrf
