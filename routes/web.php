@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\BeanController;
 use App\Http\Controllers\LoginController;
 use Illuminate\Support\Facades\Route;
 
@@ -7,5 +8,7 @@ Route::get('/', function () {
     return view('welcome');
 });
 
-Route::get('/login', [LoginController::class, "login"]);
-Route::post('/login', [LoginController::class, "authenticate"]);
+Route::get('/login', [LoginController::class, 'login']);
+Route::post('/login', [LoginController::class, 'authenticate']);
+
+Route::get('/catalogue', [BeanController::class, 'index']);
