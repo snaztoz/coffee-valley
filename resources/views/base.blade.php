@@ -18,7 +18,7 @@
     @endif
 </head>
 <body>
-    <main class="w-1/2 mx-auto">
+    <main class="w-1/2 my-16 mx-auto">
         @yield('content')
     </main>
 </body>
